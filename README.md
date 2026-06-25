@@ -1,2 +1,0 @@
-# code-alpha
-initial state
